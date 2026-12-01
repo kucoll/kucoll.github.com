@@ -2,7 +2,7 @@
 
 ![logo](_media/logo.png)
 
-# 我的技术文档 <small>V0.1</small>
+## 我的技术文档 <small>V0.1</small>
 > 记录技术成长，分享实战经验
 
 
@@ -11,8 +11,8 @@
 - 适合个人项目/开源项目/团队知识库
 
 
-[GitHub](https://github.com/docsifyjs/docsify/)
-[Get Started](#/)
+[GitHub](https://github.com/kucoll/kucoll.github.com)
+[Get Started](/README.md)
 
 <!-- 背景图片 -->
 

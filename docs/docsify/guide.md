@@ -25,7 +25,10 @@
 
 ## docsify部署
 
+[部署到GitHub Pages](https://docs.github.com/zh/pages/quickstart)
+
 ## GA统计
 1. Google GA
 2. matomo开源，前身为pwiki
 3. [github pages](https://docs.github.com/zh/pages/quickstart)
+4. [字节飞扬](https://bytesfly.vercel.app/#/)

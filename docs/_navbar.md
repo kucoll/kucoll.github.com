@@ -10,8 +10,8 @@
   * [封面](zh-cn/cover.md)
 
 
-* 配置
-  * [配置项](zh-cn/configuration.md)
+* 软件工程
+  * [git](软件工程/git.md)
   * [主题](zh-cn/themes.md)
   * [使用插件](zh-cn/plugins.md)
   * [Markdown 配置](zh-cn/markdown.md)
